@@ -1,0 +1,38 @@
+model:
+  name: gastroair
+  img_size: 224
+  num_classes: 5
+  pretrained: true
+  drop_path: 0.1
+  extra:
+    backbone: swin_tiny
+    dap_checkpoint: Outputs/dap/swin_tiny_hyperkvasir.pt
+    use_air: false
+    air_lambda: 0.3
+    air_ramp_epochs: 10
+    air_weight: 1.0
+    air_hidden: 256
+    head_dropout: 0.0
+data:
+  image_root: raw
+  img_size: 224
+  batch_size: 32
+  num_workers: 8
+  balance: class_weights
+  augment: standard
+  mixup_alpha: 0.0
+  cutmix_alpha: 0.0
+loss:
+  name: weighted_ce
+  label_smoothing: 0.05
+fold: 0
+seed: 42
+dataset: gastropath
+variant: dap
+epochs: 60
+lr: 0.0003
+weight_decay: 0.05
+warmup_epochs: 5
+amp: true
+early_stop_patience: 15
+notes: ''

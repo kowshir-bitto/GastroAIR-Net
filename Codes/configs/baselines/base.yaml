@@ -1,0 +1,46 @@
+# Shared settings for every baseline run. The model name, pretrained flag and
+# fold are supplied on the command line by run_baselines.sh, so this file is the
+# single place a shared hyperparameter changes - and because train.py snapshots
+# the resolved config into each run directory, T2 still records exactly what ran.
+#
+# Fairness notes that belong in the paper, not just here:
+#  * Identical schedule, augmentation and balancing for every model. The only
+#    thing that differs between rows of T4 is the architecture.
+#  * balance=class_weights rather than oversampling: Cancer is 8.5 % of the set
+#    and duplicating its 236 training images five times would overfit them,
+#    whereas reweighting the loss leaves the data untouched. Oversampling is
+#    kept as an ablation, not the default.
+#  * image_root=raw. CLAHE is a separate ablation row (PLAN.md 3.4), not baked in.
+
+model:
+  name: resnet50          # overridden per run
+  img_size: 224
+  num_classes: 5
+  pretrained: true        # overridden per run
+  drop_path: 0.1
+
+data:
+  image_root: raw
+  img_size: 224
+  batch_size: 32
+  num_workers: 8
+  balance: class_weights
+  augment: standard
+  mixup_alpha: 0.0
+  cutmix_alpha: 0.0
+
+loss:
+  name: weighted_ce
+  label_smoothing: 0.05
+
+fold: 0
+seed: 42
+dataset: gastropath
+variant: ""
+epochs: 60
+lr: 0.0003
+weight_decay: 0.05
+warmup_epochs: 5
+amp: true
+early_stop_patience: 15
+notes: ""

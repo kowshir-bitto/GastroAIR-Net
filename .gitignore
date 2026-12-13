@@ -1,0 +1,94 @@
+# Code only. Everything a run produces, everything a run consumes, and everything
+# that can be regenerated from the two stays out of the repository.
+
+# ---------------------------------------------------------------- data
+# GastroPath is clinical and not redistributable; GastroVision and HyperKvasir are
+# large and downloadable. README.md section 1 gives the source and the download
+# command for each, including the caveats that have to travel with the numbers.
+GastroPath Dataset/
+Data/
+!Data/.gitkeep
+
+# The domain-adaptive pretraining checkpoint. 110 MB, and the proposed model
+# cannot be built without it - but it is a build product of dap_pretrain.py, so
+# it is regenerated rather than committed.
+Outputs/dap/
+
+# ---------------------------------------------------------------- run outputs
+# Outputs/runs/ is tens of GB of checkpoints and per-sample arrays; the tables and
+# figures under Outputs/ are all regenerated from it. Two things are kept because
+# they are documentation rather than output: the coverage index, and the plan.
+Outputs/*
+!Outputs/FIGURES_INDEX.md
+
+# ---------------------------------------------------------------- manuscript
+# The paper draft, plans and journal submission files stay local.
+Paper/
+
+# Working directories from abandoned or superseded experiments.
+_discarded/
+nohup.out
+
+# ---------------------------------------------------------------- model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# ---------------------------------------------------------------- large arrays
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# ---------------------------------------------------------------- results
+# Regenerate with the commands in README.md section 4.
+*.xlsx
+*.csv
+*.tex
+# ...except the small hand-maintained inputs, which are code in all but extension.
+!Codes/**/*.csv
+
+# ---------------------------------------------------------------- figures
+*.png
+*.pdf
+*.jpg
+*.jpeg
+*.svg
+*.gif
+
+# ---------------------------------------------------------------- python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------- tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------------------------------------------------------------- editors and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------- secrets
+# HF_TOKEN and anything like it. Never commit a token used to pull datasets.
+.env
+.env.*
+*.key
+*.pem

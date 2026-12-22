@@ -1,0 +1,90 @@
+{
+  "a": "GastroVision",
+  "b": "HyperKvasir",
+  "mode": "between",
+  "n_a": 3383,
+  "n_b": 10662,
+  "unreadable_a": 0,
+  "unreadable_b": 0,
+  "thresholds": {
+    "near_exact_phash_dhash": [
+      2,
+      2
+    ],
+    "near_dup_phash_dhash": [
+      8,
+      12
+    ],
+    "near_dup_confirm_pearson_r": 0.9
+  },
+  "totals": {
+    "n": 3383,
+    "exact": 0,
+    "near_exact": 14,
+    "near_dup": 24
+  },
+  "per_class_of_a": {
+    "Cecum": {
+      "n": 113,
+      "exact": 0,
+      "near_exact": 0,
+      "near_dup": 1
+    },
+    "Colon polyps": {
+      "n": 820,
+      "exact": 0,
+      "near_exact": 0,
+      "near_dup": 1
+    },
+    "Colorectal cancer": {
+      "n": 139,
+      "exact": 0,
+      "near_exact": 0,
+      "near_dup": 0
+    },
+    "Esophagitis": {
+      "n": 107,
+      "exact": 0,
+      "near_exact": 0,
+      "near_dup": 1
+    },
+    "Gastroesophageal_junction_normal z-line": {
+      "n": 330,
+      "exact": 0,
+      "near_exact": 0,
+      "near_dup": 3
+    },
+    "Ileocecal valve": {
+      "n": 200,
+      "exact": 0,
+      "near_exact": 0,
+      "near_dup": 0
+    },
+    "Normal esophagus": {
+      "n": 140,
+      "exact": 0,
+      "near_exact": 0,
+      "near_dup": 0
+    },
+    "Normal mucosa and vascular pattern in the large bowel": {
+      "n": 1467,
+      "exact": 0,
+      "near_exact": 0,
+      "near_dup": 3
+    },
+    "Retroflex rectum": {
+      "n": 67,
+      "exact": 0,
+      "near_exact": 14,
+      "near_dup": 15
+    }
+  },
+  "n_confirmed_pairs": 25,
+  "n_images_in_confirmed_pairs": 48,
+  "nn_phash_quantiles": {
+    "0.01": 6.0,
+    "0.05": 8.0,
+    "0.25": 10.0,
+    "0.5": 12.0
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "n_a": 3383,
+  "n_b": 3383,
+  "mode": "within",
+  "overall": {
+    "le_0.02": 14,
+    "le_0.05": 14,
+    "le_0.1": 97,
+    "le_0.15": 1151
+  },
+  "per_class": {
+    "Cecum": {
+      "n": 113,
+      "le_0.02": 0,
+      "le_0.05": 0,
+      "le_0.1": 2,
+      "le_0.15": 31
+    },
+    "Colon polyps": {
+      "n": 820,
+      "le_0.02": 6,
+      "le_0.05": 6,
+      "le_0.1": 19,
+      "le_0.15": 181
+    },
+    "Colorectal cancer": {
+      "n": 139,
+      "le_0.02": 2,
+      "le_0.05": 2,
+      "le_0.1": 2,
+      "le_0.15": 17
+    },
+    "Esophagitis": {
+      "n": 107,
+      "le_0.02": 1,
+      "le_0.05": 1,
+      "le_0.1": 5,
+      "le_0.15": 51
+    },
+    "Gastroesophageal_junction_normal z-line": {
+      "n": 330,
+      "le_0.02": 2,
+      "le_0.05": 2,
+      "le_0.1": 11,
+      "le_0.15": 163
+    },
+    "Ileocecal valve": {
+      "n": 200,
+      "le_0.02": 2,
+      "le_0.05": 2,
+      "le_0.1": 6,
+      "le_0.15": 83
+    },
+    "Normal esophagus": {
+      "n": 140,
+      "le_0.02": 1,
+      "le_0.05": 1,
+      "le_0.1": 20,
+      "le_0.15": 91
+    },
+    "Normal mucosa and vascular pattern in the large bowel": {
+      "n": 1467,
+      "le_0.02": 0,
+      "le_0.05": 0,
+      "le_0.1": 32,
+      "le_0.15": 530
+    },
+    "Retroflex rectum": {
+      "n": 67,
+      "le_0.02": 0,
+      "le_0.05": 0,
+      "le_0.1": 0,
+      "le_0.15": 4
+    }
+  },
+  "median_nn_dist": 0.16497725248336792
+}
